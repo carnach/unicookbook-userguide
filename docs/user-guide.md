@@ -240,6 +240,19 @@ Toggle this on if you want to see traffic signals for each recipe while browsing
 
 ---
 
+#### Enable Recipe Images
+
+**Default:** Hidden (unchecked)
+
+When enabled:
+- ✅ Show dish photos on recipe detail pages
+- ✅ Unlock the image grid view in the list toggle
+- ✅ Show image upload controls when editing or adding recipes
+
+Use this if you want a more visual recipe browsing experience.
+
+---
+
 ### Overview
 
 UniCookbook offers multiple ways to add recipes using AI-powered parsing:
@@ -338,6 +351,7 @@ After parsing, you'll see a preview where you can:
 - Add, remove, or reorder ingredients and instructions
 - Review AI conversions and translations
 - Add custom tags
+- Upload a dish image (when enabled in Preferences)
 - Save or discard the recipe
 
 ### Default Behavior
@@ -378,6 +392,9 @@ Recipes are displayed as cards showing:
 - 🟡 Yellow cards = Untested recipes (visible only to authorized users)
 - ⚪ White cards = Approved recipes
 
+**Image Grid View (optional):**
+If **Enable Recipe Images** is turned on, the compact/normal toggle cycles through a third view that shows recipes as image tiles (2 across on mobile). Recipes without images show a colored tile with the name.
+
 ### Recipe Detail View
 
 Click any recipe card to view full details:
@@ -387,6 +404,7 @@ Click any recipe card to view full details:
 - Contributor information
 - Tags
 - Approval status (for untested recipes)
+- Dish image (when enabled)
 
 ### Action Buttons
 
@@ -995,6 +1013,7 @@ The app intelligently tracks where you came from:
 - Ingredient groups preserved
 - Instruction sections preserved
 - No UI elements (buttons, filters)
+- Optional dish image in the top-left (when enabled)
 
 ### Download as PDF
 
