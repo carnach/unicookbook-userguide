@@ -480,16 +480,19 @@ Cooking Mode is a mobile-friendly feature designed to help you follow recipes ha
 
 #### Checking Ingredients
 
-When you enable Cooking Mode, the page automatically scrolls to the ingredients section.
+When you enable Cooking Mode on mobile, the recipe switches into a swipeable layout with two pages: Ingredients and Steps. The dots at the bottom indicate which page you are on.
 
-1. Tap on any ingredient to check it off
-2. Checked ingredients appear with a green checkmark and strikethrough
-3. Tap again to uncheck an ingredient
-4. There's no requirement to check all ingredients before moving to instructions
+**Tip:** Add a short screen recording here showing the swipe between Ingredients and Steps.
+
+1. Swipe left/right (or use the buttons) to switch between Ingredients and Steps
+2. Tap on any ingredient to check it off
+3. Checked ingredients appear with a green checkmark and strikethrough
+4. Tap again to uncheck an ingredient
+5. There's no requirement to check all ingredients before moving to instructions
 
 #### Following Instructions
 
-After checking ingredients, scroll down to the instructions section:
+On the Steps page:
 
 1. The current step is highlighted in orange with a larger font
 2. The step navigation controls are always visible at the top (sticky)
@@ -497,11 +500,14 @@ After checking ingredients, scroll down to the instructions section:
 4. Or tap any step directly to jump to it
 5. The current step automatically scrolls into view when you navigate
 6. Progress is displayed as "Step X of Y"
+7. The step panel lists ingredients matched to the current step text
+8. Tap an ingredient in the step panel to mark it used; the checkmark syncs with the Ingredients page
 
 #### Resetting Progress
 
 During cooking mode:
 - Click the **Reset** button to clear all checked ingredients and return to step 1
+- The view scrolls back to the top of the page so the cooking mode controls are visible
 - Alternatively, exit cooking mode (tap the menu and select "Exit Cooking Mode") to automatically reset all progress
 
 ### Screen Wake Lock
